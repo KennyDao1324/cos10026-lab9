@@ -1,0 +1,4 @@
+.DS_Store
+.env
+settings.local.php
+*.log
